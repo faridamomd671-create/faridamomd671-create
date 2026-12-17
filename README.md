@@ -1,7 +1,6 @@
 # Hi, I'm Farida Mohammed 👋
 
-AI student at Sphinx University (Class of 2029), focused on Machine Learning and Data Analysis. I like taking models past the notebook: preprocessing, evaluation, deployment.
-
+AI student at Sphinx University , focused on Machine Learning and Data Analysis.
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farida-mohammed-a32792393) [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=firefox&logoColor=white)](https://faridamomd671-create.github.io) [![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:faridamomd671@gmail.com)
 
